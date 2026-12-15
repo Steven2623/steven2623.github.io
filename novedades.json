@@ -1,0 +1,14 @@
+{
+  "ultima_version": 16,
+  "noticias": [
+    {
+      "id": "navidad2026",
+      "titulo": "¡Llegó la Navidad!",
+      "texto": "Vístete con el gorro de Santa y el traje navideño, y decora tu restaurante con luces y un arbolito. ¡Mira anuncios para que te salgan más baratos!",
+      "boton": "Ver en la Tienda",
+      "accion": "tienda_navidad",
+      "imagen": "navidad",
+      "hasta": "2027-01-07"
+    }
+  ]
+}
