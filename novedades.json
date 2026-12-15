@@ -1,6 +1,14 @@
 {
-  "ultima_version": 16,
+  "ultima_version": 17,
   "noticias": [
+    {
+      "id": "local_navidad2026",
+      "titulo": "¡Restaurante navideño!",
+      "texto": "Cocina en un local de Navidad con regalos, muñeco de nieve y luces. Cuesta 1000 monedas, pero cada anuncio le baja 100: ¡con 10 anuncios es gratis!",
+      "imagen": "local_navidad",
+      "compra": "local",
+      "hasta": "2027-01-07"
+    },
     {
       "id": "navidad2026",
       "titulo": "¡Llegó la Navidad!",
