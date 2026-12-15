@@ -2,6 +2,14 @@
   "ultima_version": 18,
   "noticias": [
     {
+      "id": "musica_navidad2026",
+      "titulo": "¡Música navideña!",
+      "texto": "Cocina con cascabeles y Jingle Bells sonando de fondo. Cuesta 500 monedas, pero cada anuncio le baja 100: ¡con 5 anuncios es gratis!",
+      "imagen": "musica",
+      "compra": "musica",
+      "hasta": "2027-01-07"
+    },
+    {
       "id": "local_navidad2026",
       "titulo": "¡Restaurante navideño!",
       "texto": "Cocina en un local de Navidad con regalos, muñeco de nieve y luces. Cuesta 1000 monedas, pero cada anuncio le baja 100: ¡con 10 anuncios es gratis!",
