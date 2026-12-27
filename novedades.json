@@ -1,6 +1,24 @@
 {
-  "ultima_version": 23,
+  "ultima_version": 24,
   "noticias": [
+    {
+      "id": "anio_nuevo2027",
+      "titulo": "¡Feliz Año Nuevo!",
+      "texto": "Del 31 de diciembre al 2 de enero todas las rondas pagan el DOBLE. Atiende 27 clientes en esos días y gana el gorro de fiesta + 300 monedas. En la Tienda hay gorro de fiesta, fuegos artificiales y confeti.",
+      "boton": "Ver en la Tienda",
+      "accion": "tienda_fiestas",
+      "imagen": "anio",
+      "hasta": "2027-01-10"
+    },
+    {
+      "id": "local_lujo2027",
+      "titulo": "Restaurante de lujo",
+      "texto": "Filete, camarones, pastel y langosta solo se cocinan en el Restaurante de lujo. Cada anuncio le baja 500 monedas al precio, ¡y puedes probarlo gratis una ronda!",
+      "boton": "Ver el local",
+      "accion": "tienda_local",
+      "imagen": "local_lujo",
+      "hasta": "2027-03-01"
+    },
     {
       "id": "chefs_nuevos2026",
       "titulo": "¡6 chefs nuevos!",
