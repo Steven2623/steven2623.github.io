@@ -1,6 +1,15 @@
 {
-  "ultima_version": 24,
+  "ultima_version": 26,
   "noticias": [
+        {
+      "id": "batalla29",
+      "titulo": "¡Se vale robar!",
+      "texto": "En Batalla todas las cocinas son de todos. Congela a un rival con Hielo, tócalo y róbale el plato. Además el apagón sale más seguido y tu ropa del Vestidor ya se ve puesta en tu chef.",
+      "boton": "Ver el Vestidor",
+      "accion": "tienda_vestidor",
+      "imagen": "chefs",
+      "hasta": "2027-03-01"
+    },
     {
       "id": "anio_nuevo2027",
       "titulo": "¡Feliz Año Nuevo!",
